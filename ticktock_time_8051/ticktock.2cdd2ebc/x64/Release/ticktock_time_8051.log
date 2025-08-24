@@ -1,0 +1,6 @@
+﻿  ticktock_time_8051.c
+  正在生成代码
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 7 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  ticktock_time_8051.vcxproj -> E:\VS studio file\项目文件夹\ticktock_time_8051\x64\Release\ticktock_time_8051.exe
